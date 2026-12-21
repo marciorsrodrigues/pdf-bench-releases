@@ -11,7 +11,7 @@ body { margin:0; color:var(--ink); background:radial-gradient(ellipse 75% 420px 
 main { width:min(1100px,91%);margin:auto }
 a { color:var(--accent);text-underline-offset:.2em }
 a:hover { text-decoration-thickness:2px }
-nav,.brand,.langs,.downloads,.download,.portable,.actions,.actions button,.demo-footer,.workbar { display:flex;align-items:center }
+nav,.brand,.langs,.downloads,.download,.actions,.actions button,.demo-footer,.workbar { display:flex;align-items:center }
 nav { height:82px;gap:32px;border-bottom:1px solid var(--line);font-size:.93rem }
 nav a { font-weight:550;text-decoration:none;color:var(--muted) }
 nav a:hover { color:var(--accent) }
@@ -31,12 +31,11 @@ h3 { margin:20px 0 6px;font-size:1.13rem }
 p { margin:0 0 16px;color:var(--muted) }
 .summary { font-size:clamp(1.06rem,1.52vw,1.24rem);max-width:660px;margin:auto;text-wrap:balance }
 .downloads { justify-content:center;gap:12px;margin:29px auto 13px }
-.download,.portable { justify-content:center;gap:11px;min-height:54px;font-weight:650;color:white;text-decoration:none;padding:12px 23px;border-radius:12px;background:var(--button);box-shadow:0 5px 13px #0e55d420 }
-.portable { background:var(--surface);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line) }
+.download { justify-content:center;gap:11px;min-height:54px;font-weight:650;color:white;text-decoration:none;padding:12px 23px;border-radius:12px;background:var(--button);box-shadow:0 5px 13px #0e55d420 }
 .download:hover { filter:brightness(1.1) }
-.portable:hover { color:var(--accent) }
 .meta,figcaption,footer { font-size:.92rem;color:var(--muted) }
 .meta { margin:0 }
+.other { margin-top:14px }
 section,footer { border-top:1px solid var(--line);padding:56px 0 }
 .demo { max-width:956px;background:#1a2130;border:1px solid #42506a;border-radius:20px;padding:0;margin:0 auto 72px;overflow:hidden;color:#f4f7ff;box-shadow:0 24px 60px -10px var(--shadow),0 6px 12px #112b511a }
 .workbar { background:#272f40;gap:12px;padding:14px 22px;font-size:.96rem }
@@ -100,7 +99,6 @@ code { display:inline-block;max-width:100%;overflow-wrap:anywhere;font:.85rem/1.
   .number { margin-top:12px }
   .downloads { flex-direction:column;gap:4px;margin:23px 0 9px }
   .download { padding:13px 15px;font-size:1rem }
-  .portable { background:none;box-shadow:none;font-size:.95rem;color:var(--accent);min-height:38px;padding:7px 0 }
   header { padding-bottom:25px }
   .meta { text-wrap:balance;font-size:.86rem }
   section,footer { padding:34px 0 }

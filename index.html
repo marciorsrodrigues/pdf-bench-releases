@@ -21,13 +21,16 @@
   <h1><span data-en="Edit PDFs ">Edita PDFs </span><em data-en="on your PC.">no teu PC.</em></h1>
   <p class="summary" data-en="Correct text, combine files and rearrange pages on Windows. Your documents stay on your computer. No account required.">Corrige texto, junta ficheiros e reorganiza páginas no Windows. Os teus documentos ficam no computador, sem precisares de criar uma conta.</p>
   <div class="downloads">
-    <a class="download" href="downloads/PDF-Bench-0.2.13-windows-x64-setup.exe" download>
+    <a class="download" id="store" href="https://apps.microsoft.com/detail/9NRFJJRZ1XW9">
       <svg viewBox="0 0 17 17" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M0 0h8v8H0zm9 0h8v8H9zM0 9h8v8H0zm9 0h8v8H9z"/></svg>
-      <span data-en="Download PDF Bench 0.2.13">Descarregar o PDF Bench 0.2.13</span>
+      <span data-en="Get it from Microsoft Store">Obter na Microsoft Store</span>
     </a>
-    <a class="portable" href="downloads/PDF-Bench-0.2.13-windows-x64-portable.zip" download data-en="Portable ZIP">Versão portátil (.zip)</a>
   </div>
-  <p class="meta" data-en="Windows x64 · 10,3 MB installer · Free">Windows x64 · Instalador de 10,3 MB · Grátis</p>
+  <p class="meta" data-en="Free · Windows x64 · Signed by Microsoft · Automatic updates">Grátis · Windows x64 · Assinado pela Microsoft · Atualizações automáticas</p>
+  <p class="meta other"><span data-en="Other downloads:">Outras opções de download:</span>
+    <a id="setup" href="downloads/PDF-Bench-0.2.13-windows-x64-setup.exe" download data-en="0.2.13 installer (10,3 MB)">instalador 0.2.13 (10,3 MB)</a> ·
+    <a id="portable" href="downloads/PDF-Bench-0.2.13-windows-x64-portable.zip" download data-en="portable ZIP">versão portátil (.zip)</a> ·
+    <a href="#warning" data-en="Windows may show a warning">o Windows pode mostrar um aviso</a></p>
 </header>
 <section class="demo" id="demo" aria-labelledby="demo-title">
   <div class="workbar">
@@ -79,10 +82,13 @@
 <section class="update">
 <h2 data-en="Updating PDF Bench">Atualizar o PDF Bench</h2>
 <p data-en="The app checks for updates at launch. You can install optional updates now or later. If your version falls below the supported minimum, you must update to continue.">A aplicação procura novas versões ao abrir. Podes instalar ou adiar as atualizações opcionais. Para continuar a usar uma versão abaixo do mínimo suportado, tens de atualizar.</p>
+<p data-en="If you installed PDFBench from the Microsoft Store, the Store installs updates for you.">Se instalaste o PDFBench pela Microsoft Store, é a Store que instala as atualizações.</p>
 <a href="downloads/PDF-Bench-0.2.13-windows-x64-setup.exe" download data-en="Download the 0.2.13 installer">Descarregar o instalador 0.2.13</a>
 </section>
 <section id="faq">
 <h2 data-en="Frequently asked questions">Perguntas frequentes</h2>
+<details><summary data-en="Which edition should I choose?">Que edição devo escolher?</summary>
+<p data-en="All editions are free and have the same PDF tools. The Microsoft Store edition is called PDFBench, without a space. It is signed by Microsoft and updated by the Store. The installer checks for updates when the app opens. The portable edition runs from a folder without installation. New versions may reach the Store later because Microsoft reviews them first.">Todas as edições são grátis e têm as mesmas ferramentas de PDF. A da Microsoft Store chama-se PDFBench, sem espaço, é assinada pela Microsoft e atualizada pela Store. A do instalador procura atualizações quando abres a aplicação. A portátil funciona a partir de uma pasta, sem instalação. As novas versões podem chegar mais tarde à Store, porque a Microsoft as analisa primeiro.</p></details>
 <details><summary data-en="How do I prevent changes to text and form fields?">Como impeço alterações ao texto e aos campos de um formulário?</summary>
 <p data-en="In Protect, clear Allow editing and Allow form filling. Disable annotations and page assembly too if readers should only view the document. Use a separate owner password, keep it private and share the new protected copy. The open password is optional. Other readers may apply different rules.">Em Protect, desmarca Allow editing e Allow form filling. Para impedir anotações ou alterações à ordem das páginas, desmarca também Allow annotations e Allow assembly. Define uma palavra-passe de proprietário diferente da de abertura, guarda-a em privado e partilha a nova cópia protegida. A palavra-passe de abertura é opcional. Outros leitores podem aplicar regras diferentes.</p></details>
 <details><summary data-en="How do I make PDF Bench my default reader?">Como defino o PDF Bench como leitor predefinido?</summary>
@@ -91,8 +97,8 @@
 <p data-en="Yes. Extract the ZIP to a folder and open PDF Bench.exe. Download a new ZIP to stay portable. Updating inside the app launches the Windows installer.">Sim. Extrai o ZIP para uma pasta e abre PDF Bench.exe. Para continuar a usar a edição portátil, descarrega um novo ZIP quando houver atualizações. A atualização dentro da aplicação inicia o instalador.</p></details>
 <details><summary data-en="Where can I check my version?">Onde posso verificar a versão instalada?</summary>
 <p data-en="Open the menu and choose “Sobre o PDF Bench” (About). Select “Procurar atualizações” to check for a new release.">Abre o menu e seleciona Sobre o PDF Bench. A opção Procurar atualizações permite verificar manualmente a versão mais recente.</p></details>
-<details><summary data-en="Why does Windows show a publisher warning?">Porque aparece um aviso do Windows?</summary>
-<p data-en="The installer does not yet have a Windows publisher certificate. SmartScreen may show a warning. PDF Bench verifies the update signature separately before installation.">O instalador ainda não tem assinatura de editor do Windows. O SmartScreen pode apresentar um aviso. A aplicação valida separadamente a assinatura das atualizações.</p></details>
+<details id="warning"><summary data-en="Why does Windows show a publisher warning?">Porque aparece um aviso do Windows?</summary>
+<p data-en="The installer does not yet have a Windows publisher certificate. SmartScreen may show a warning. To avoid it, install the edition signed by Microsoft from the Microsoft Store. With the installer, PDF Bench verifies the signature of each update separately.">O instalador ainda não tem assinatura de editor do Windows. O SmartScreen pode apresentar um aviso. Para o evitares, instala a edição da Microsoft Store, assinada pela Microsoft. Na edição do instalador, a aplicação valida separadamente a assinatura das atualizações.</p></details>
 </section>
 <footer>
 <p>PDF Bench 0.2.13 · Marcio Rodrigues</p>
