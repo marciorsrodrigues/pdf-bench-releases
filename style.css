@@ -74,6 +74,8 @@ figure { margin:0 }
 figure img { width:100%;display:block;border-radius:12px;box-shadow:0 12px 30px var(--shadow) }
 figcaption { margin-top:17px }
 .update { max-width:80ch }
+.policy section { max-width:80ch;margin:auto;padding:36px 0 }
+.policy section h2 { margin-bottom:14px }
 details { padding:16px 20px;border:1px solid var(--line);border-radius:12px;margin-top:10px;background:var(--surface) }
 summary { font-weight:600;cursor:pointer }
 summary::marker { color:var(--accent) }
